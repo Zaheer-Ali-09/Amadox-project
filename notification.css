@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d7e0e0;
+}
+
+/* header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+    align-items: center;
+}
+
+header .nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header .nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+
+header .nav a:hover {
+    color: #cc7a29;
+    cursor: pointer;
+}
+
+header .logo {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+header .logo img {
+    width: 350px;
+}
+
+header .icon {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+}
+
+header .icon i:hover {
+    color: #cc7a29;
+    cursor: pointer;
+}
+
+header .icon a {
+    color: black;
+}
+
+/* buttons */
+.btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btns button {
+    padding: 2rem 9rem 2rem 9rem;
+    border-bottom-left-radius: 6rem;
+    border-bottom-right-radius: 6rem;
+    background: #cc7a29;
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* container */
+.container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 30px;
+    margin-left: 110px;
+}
+
+.container i {
+    font-size: 24px;
+    color: black;
+}
+.notification{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.notification h5{
+    width: 80%;
+    height: 10vh;
+    font-size: 20px;
+    align-items: center;
+    display: flex;
+    margin-left: 100px;
+    margin-top: 10px;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 2px 4px 2px 1px rgba(0, 0, 0, 0.5);
+    border-left: 10px solid #cc7a29;
+    border-bottom: 1px solid #cc7a29;
+    border-right: 1px solid #cc7a29;
+    border-top: 1px solid #cc7a29;
+}

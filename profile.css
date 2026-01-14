@@ -1,0 +1,132 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d7e0e0;
+}
+
+/* header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+    align-items: center;
+}
+
+header .nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header .nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+
+header .nav a:hover {
+    color: #cc7a29;
+    cursor: pointer;
+}
+
+header .logo {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+header .logo img {
+    width: 350px;
+}
+
+header .icon {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+}
+
+header .icon i:hover {
+    color: #cc7a29;
+    cursor: pointer;
+}
+header .icon a{
+    color: black;
+}
+/* buttons */
+.btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btns button {
+    padding: 2rem 9rem 2rem 9rem;
+    border-bottom-left-radius: 6rem;
+    border-bottom-right-radius: 6rem;
+    background: #cc7a29;
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* profile */
+.container {
+    width: 600px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px 20px;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 8px 12px;
+    border: 2px solid orange;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+input[readonly] {
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 60px;
+}

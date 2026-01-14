@@ -1,0 +1,135 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d7e0e0;
+}
+
+/* header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+    align-items: center;
+}
+
+header .nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header .nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+
+}
+
+header .nav a:hover {
+    color: #cc7a29;
+    cursor: pointer;
+}
+
+header .logo {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+header .logo img {
+    width: 350px;
+}
+
+header .icon {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+}
+header .icon a{
+    color: black;
+
+}
+header .icon i:hover {
+    color: #cc7a29;
+    cursor: pointer;
+}
+
+/* buttons */
+.btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btns button {
+    padding: 2rem 9rem 2rem 9rem;
+    border-bottom-left-radius: 6rem;
+    border-bottom-right-radius: 6rem;
+    background: #cc7a29;
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero h3 {
+    font-size: 40px;
+    margin-top: 30px;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero button {
+    padding: 0.9rem 3rem 0.9rem 3rem;
+    border-bottom-left-radius: 6rem;
+    border-bottom-right-radius: 6rem;
+    border: none;
+    background: #cc7a29;
+    color: white;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.hero a {
+    text-decoration: none;
+    color: black;
+}
+
+/* level-img */
+.level-img {
+    width: 80%;
+    height: 80vh;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.level-img img {
+    width: 100%;
+    height: 100vh;
+}
